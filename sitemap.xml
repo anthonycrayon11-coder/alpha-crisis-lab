@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://anthonycrayon11-coder.github.io/alpha-crisis-lab/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anthonycrayon11-coder.github.io/alpha-crisis-lab/09-model.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anthonycrayon11-coder.github.io/alpha-crisis-lab/10-framework.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anthonycrayon11-coder.github.io/alpha-crisis-lab/11-case-review.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anthonycrayon11-coder.github.io/alpha-crisis-lab/12-market-crises.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anthonycrayon11-coder.github.io/alpha-crisis-lab/14-interview.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anthonycrayon11-coder.github.io/alpha-crisis-lab/english.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://anthonycrayon11-coder.github.io/alpha-crisis-lab/video.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://anthonycrayon11-coder.github.io/alpha-crisis-lab/video-cover.jpg</video:thumbnail_loc>
+      <video:title>大跌之后，先别急着买！危机投资实验室如何判断一家公司是否被低估？</video:title>
+      <video:description>一家公司股价大跌，研究从哪里开始？用 67 秒认识危机投资实验室，了解企业基本面、价值判断和市场情绪之间的关系。</video:description>
+      <video:content_loc>https://anthonycrayon11-coder.github.io/alpha-crisis-lab/media/alpha-crisis-lab.mp4</video:content_loc>
+      <video:duration>67</video:duration>
+      <video:publication_date>2026-12-19</video:publication_date>
+    </video:video>
+  </url>
+</urlset>

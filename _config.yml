@@ -1,0 +1,12 @@
+title: "危机投资实验室 · 研究文集"
+url: "https://anthonycrayon11-coder.github.io"
+baseurl: "/alpha-crisis-lab"
+exclude:
+  - README.md
+  - media/README.md
+  - 09-model-text.md
+  - 10-framework-text.md
+  - 11-case-review-text.md
+  - 12-market-crises-text.md
+  - 14-interview-text.md
+  - stars-text.md

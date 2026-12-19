@@ -1,8 +1,12 @@
 # 危机投资实验室 · 研究文集
 
-**Alpha Crisis Lab**　｜　[在线阅读与播放](https://anthonycrayon11-coder.github.io/alpha-crisis-lab/)
+**Alpha Crisis Lab**　｜　[研究文集与视频](https://anthonycrayon11-coder.github.io/alpha-crisis-lab/)
 
-从投资模型到案例复盘，六篇文章和一部官方短片。
+危机投资实验室用 AI 辅助企业基本面研究。这里保存六篇完整中文原稿及一部官方短片，读者可以查阅研究方法、假设变化和判断修正记录。
+
+[官方网站](https://alphacrisis.com/)　·　[方法论与版本记录](https://alphacrisis.com/methodology/)　·　[创始人介绍](https://alphacrisis.com/faq/founder/)　·　[English reading guide](https://anthonycrayon11-coder.github.io/alpha-crisis-lab/english.html)
+
+Alpha Crisis Lab studies how businesses respond to crises. Read the original Chinese essays and explore the reasoning behind changes in a research judgment.
 
 ## 文章目录
 
