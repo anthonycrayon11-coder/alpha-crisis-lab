@@ -1,0 +1,27 @@
+# 危机投资实验室 · 研究文集
+
+**Alpha Crisis Lab**　｜　[在线阅读与播放](https://anthonycrayon11-coder.github.io/alpha-crisis-lab/)
+
+从投资模型到案例复盘，六篇文章和一部官方短片。
+
+## 文章目录
+
+**模型总纲**　[危机投资模型：从思想原则到投研方法、资金管理与社区实践](09-model-text.md)
+
+**方法论文**　[危机投资：一个面向长期投资者的简洁框架](10-framework-text.md)
+
+**案例复盘**　[先写下，再认错：一份研究怎样被自己的证伪线推翻](11-case-review-text.md)
+
+**研究特写**　[被错杀的好公司，谁看得见，谁等得住？](12-market-crises-text.md)
+
+**创始人访谈**　[社区对危机投资实验室的灵魂之问（完整版）](14-interview-text.md)
+
+**随笔**　[人类算得出星辰，却算不准自己的恐惧](stars-text.md)
+
+## 官方视频
+
+[▶ 大跌之后，先别急着买！危机投资实验室如何判断一家公司是否被低估？](https://anthonycrayon11-coder.github.io/alpha-crisis-lab/video.html)　·　01:07　·　[MP4 原片](media/alpha-crisis-lab.mp4)
+
+---
+
+本文集供研究与交流使用。历史案例仅用于说明研究方法，不构成投资建议。
